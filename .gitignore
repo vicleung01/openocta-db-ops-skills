@@ -1,0 +1,22 @@
+# Internal validation traces — contain environment-specific identifiers from the
+# source deployment. MUST NOT be submitted to the public PR.
+# Kept locally as validation evidence only.
+_internal-validation/
+
+# Local-only standalone demo page — content covered by final-report.html / DEMO.md
+demo.html
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
